@@ -1,20 +1,20 @@
 {
-  "name": "contextily",
-  "package": "contextily",
-  "version": "1.0.0",
-  "title": "مكتبة contextily — مكتبة contextily للغة APL للغة APL",
-  "description": "مكتبة contextily للغة APL. كلمات عربية للغة APL تلف حزمة contextily.",
-  "entry": "contextily_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "contextily"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "contextily"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-contextily"
+ "name": "contextily",
+ "package": "contextily",
+ "version": "1.0.0",
+ "title": "مكتبة contextily للغة APL",
+ "description": "مكتبة contextily للغة APL. كلمات عربية للغة APL تلف حزمة contextily.",
+ "entry": "contextily_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "contextily"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "contextily"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-contextily"
 }
