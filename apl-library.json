@@ -3,7 +3,7 @@
  "package": "contextily",
  "version": "1.0.0",
  "title": "مكتبة contextily للغة APL",
- "description": "مكتبة contextily للغة APL. كلمات عربية للغة APL تلف حزمة contextily.",
+ "description": "إضافة خرائط أساس للرسوم الجغرافية بأسماء عربية: رسم الأماكن وإسناد المصدر.",
  "entry": "contextily_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
