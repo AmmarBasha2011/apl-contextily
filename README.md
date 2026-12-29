@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة contextily للغة APL
 
 مكتبة contextily للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `contextily`.
